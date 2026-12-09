@@ -2,19 +2,19 @@ class EpackCore < Formula
   desc "CLI for creating and verifying evidence packs (core: no components)"
   homepage "https://github.com/locktivity/epack"
   license "Apache-2.0"
-  version "0.14.0"
+  version "0.14.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.0/epack-core-darwin-arm64"
-      sha256 "0ba2d0ac2c1389a9f82978ceb5f990fbf1484065e1cde82ae59843dfb865a10b"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.1/epack-core-darwin-arm64"
+      sha256 "22295f598270c7ed03cf8cd7523475782854355fff36ef2c4e50f7403bc8be09"
       def install
         bin.install "epack-core-darwin-arm64" => "epack-core"
       end
     end
     on_intel do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.0/epack-core-darwin-amd64"
-      sha256 "e455a426278b3275d18eec0ae5416b42286879b7b92bfbe62088965635e31aed"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.1/epack-core-darwin-amd64"
+      sha256 "48b3c5a809d0d40401f884edd0232625ff756e049328d306dc15296346d0b980"
       def install
         bin.install "epack-core-darwin-amd64" => "epack-core"
       end
@@ -23,15 +23,15 @@ class EpackCore < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.0/epack-core-linux-arm64"
-      sha256 "2a029a217e3bdc70006ebe38ec1869c8bc336aed75ab61cdaf8a000ff4c6ca47"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.1/epack-core-linux-arm64"
+      sha256 "36f2cd5b2ce927670dfd35df7ef15bf14c53410f21af01a7fac6af658e787e2a"
       def install
         bin.install "epack-core-linux-arm64" => "epack-core"
       end
     end
     on_intel do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.0/epack-core-linux-amd64"
-      sha256 "4aaec4e517f72106a92a3d40ecba6071e74beb86aefe684827ccaff53195b089"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.1/epack-core-linux-amd64"
+      sha256 "7295684214601c18cc318a2a225b6ce669d8458fea62be20b24a736ce27a4d08"
       def install
         bin.install "epack-core-linux-amd64" => "epack-core"
       end
