@@ -2,19 +2,19 @@ class Epack < Formula
   desc "CLI for creating and verifying evidence packs (full: components)"
   homepage "https://github.com/locktivity/epack"
   license "Apache-2.0"
-  version "0.14.2"
+  version "0.14.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.2/epack-darwin-arm64"
-      sha256 "e553d3ed28914855725f3413188974a957178daad392b2b1db18018f034c641f"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.3/epack-darwin-arm64"
+      sha256 "6b1e9e21ad1d969f14c7563cf261c8f8ebcff2e8371763144bdd0e78c86024b5"
       def install
         bin.install "epack-darwin-arm64" => "epack"
       end
     end
     on_intel do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.2/epack-darwin-amd64"
-      sha256 "048a599501bf3a74ffa7ed4f6ec6d3ffdc237da90d443bb7f0dea096d1203a25"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.3/epack-darwin-amd64"
+      sha256 "43323e21c74090eec6945a7b7514aedb75f49b961aaa72b2f3d80d139b3144c8"
       def install
         bin.install "epack-darwin-amd64" => "epack"
       end
@@ -23,15 +23,15 @@ class Epack < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.2/epack-linux-arm64"
-      sha256 "d74d7da8e50bd7a3d6ecba65f5a19b4a46b6f1ec35ec24b977fc69ceae3564ca"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.3/epack-linux-arm64"
+      sha256 "480852d723b9a079e3bf292aa510f3f10f80dbd1d4e4036d268760cce6ff0827"
       def install
         bin.install "epack-linux-arm64" => "epack"
       end
     end
     on_intel do
-      url "https://github.com/locktivity/epack/releases/download/v0.14.2/epack-linux-amd64"
-      sha256 "458ba5618a105fe31773ff573353cf5d1324328754fb1173d1b05d61896371b1"
+      url "https://github.com/locktivity/epack/releases/download/v0.14.3/epack-linux-amd64"
+      sha256 "451dc8cc3684ca7023f3c936333a8e5c6c1b908f0a972cd79c50a44e38171d90"
       def install
         bin.install "epack-linux-amd64" => "epack"
       end
